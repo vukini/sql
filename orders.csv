@@ -1,0 +1,11 @@
+id,customer_id,item,quantity,order_date
+101,1,Chain Link Fence Roll,50,2026-01-12
+102,2,Gabion Basket,20,2026-02-03
+103,1,Razor Wire Coil,10,2026-02-15
+104,3,Guard Rail Panel,15,2026-03-01
+105,5,Chain Link Fence Roll,100,2026-03-10
+106,4,Welded Mesh Panel,30,2026-03-22
+107,7,Gabion Basket,25,2026-04-02
+108,9,Guard Rail Panel,8,2026-04-14
+109,3,Chain Link Fence Roll,40,2026-04-30
+110,6,Razor Wire Coil,12,2026-05-05
